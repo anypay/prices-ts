@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
   <a href="https://www.npmjs.com/package/anypay-prices"><img src="https://img.shields.io/npm/v/anypay-prices?style=for-the-badge" alt="npm version" /></a>
-  <a href="https://github.com/anypay/prices-ts/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-ISC-00AB55?style=for-the-badge&labelColor=161C24" alt="License: ISC" /></a>
-  <a href="https://github.com/anypay/prices-ts"><img src="https://img.shields.io/github/stars/anypay/prices-ts?style=for-the-badge&color=00AB55&labelColor=161C24" alt="GitHub stars" /></a>
+  <a href="https://github.com/anypay/prices-ts/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-ISC-0077C0?style=for-the-badge&labelColor=161616" alt="License: ISC" /></a>
+  <a href="https://github.com/anypay/prices-ts"><img src="https://img.shields.io/github/stars/anypay/prices-ts?style=for-the-badge&color=0077C0&labelColor=161616" alt="GitHub stars" /></a>
 </p>
 
 <p align="center">
@@ -217,6 +217,6 @@ High-leverage improvements grounded in the current state of `prices-ts`:
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
